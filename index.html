@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<!-- Ye DOCTYPE declaration hai, browser ko batata hai ki ye HTML5 document hai -->
+<html lang="en">
+<head>
+    <!-- Meta tags document ki basic info dete hain -->
+    <meta charset="UTF-8"> <!-- Character encoding set karta hai taaki special characters sahi dikh sakein -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive design ke liye, mobile aur desktop pe adjust hota hai -->
+    <meta name="description" content="A complete HTML tutorial covering all topics with examples and detailed comments">
+    <meta name="author" content="Grok">
+    <title>Complete HTML Tutorial with Examples</title>
+    <!-- Inline CSS for styling the tutorial page -->
+    <style>
+        body {
+            font-family: Arial, sans-serif; /* Clean font for readability */
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9; /* Light background for contrast */
+            line-height: 1.6; /* Better spacing for text */
+        }
+        header, footer {
+            background-color: #007bff; /* Blue background for header/footer */
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .container {
+            max-width: 1000px; /* Center content with max width */
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+        }
+        h2, h3 {
+            color: #333; /* Dark color for headings */
+        }
+        code {
+            background: #f4f4f4; /* Light background for inline code */
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        pre {
+            background: #f4f4f4; /* Code block background */
+            padding: 10px;
+            border-left: 3px solid #007bff; /* Blue border for code blocks */
+            overflow-x: auto; /* Scroll for long code */
+        }
+        a {
+            color: #007bff; /* Blue links */
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline; /* Underline on hover */
+        }
+        table {
+            border-collapse: collapse; /* Clean table borders */
+            width: 100%;
+            margin: 10px 0;
+        }
+        th, td {
+            border: 1px solid #ddd; /* Light borders for table */
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2; /* Light header background */
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px; /* Less padding on mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header section for page title and intro -->
+    <header>
+        <h1>Complete HTML Tutorial</h1>
+        <p>Ek complete HTML guide har topic ke saath, detailed explanations aur comments ke saath</p>
+    </header>
+
+    <div class="container">
+        <!-- Topic 1: HTML Introduction and Structure -->
+        <section id="introduction">
+            <h2>1. HTML Introduction and Structure</h2>
+            <p>HTML (HyperText Markup Language) websites ka backbone hai. Ye content ko structure deta hai, jaise headings, paragraphs, aur links. Har HTML document ki ek basic structure hoti hai.</p>
+            <!-- Example of HTML structure -->
+            <h3>Example: Basic HTML Structure</h3>
+            <pre>
+&lt;!DOCTYPE html&gt; <!-- Browser ko batata hai ki ye HTML5 hai -->
+&lt;html lang="en"&gt; <!-- Root element, language set karta hai -->
+&lt;head&gt; <!-- Metadata yahan jata hai -->
+    &lt;meta charset="UTF-8"&gt; <!-- Character encoding -->
+    &lt;title&gt;My Page&lt;/title&gt; <!-- Page ka title -->
+&lt;/head&gt;
+&lt;body&gt; <!-- Visible content yahan jata hai -->
+    &lt;h1&gt;Hello World&lt;/h1&gt; <!-- Main heading -->
+    &lt;p&gt;This is my first webpage.&lt;/p&gt; <!-- Paragraph -->
+&lt;/body&gt;
+&lt;/html&gt;
+            </pre>
+            <!-- Detailed explanation with comments -->
+            <p>
+                <!-- Comment explaining DOCTYPE -->
+                - <code>&lt;!DOCTYPE html&gt;</code>: Ye browser ko batata hai ki document HTML5 format mein hai.<br>
+                <!-- Comment explaining html tag -->
+                - <code>&lt;html lang="en"&gt;</code>: Ye root element hai aur language define karta hai (English yahan).<br>
+                <!-- Comment explaining head tag -->
+                - <code>&lt;head&gt;</code>: Yahan metadata jata hai, jaise charset, title, aur CSS links.<br>
+                <!-- Comment explaining body tag -->
+                - <code>&lt;body&gt;</code>: Yahan webpage ka visible content hota hai, jaise text, images, etc.
+            </p>
+        </section>
+
+        <!-- Topic 2: HTML Elements and Tags -->
+        <section id="elements">
+            <h2>2. HTML Elements and Tags</h2>
+            <p>HTML elements tags ke through define hote hain. Har element ka opening aur closing tag hota hai, jaise <code>&lt;p&gt;&lt;/p&gt;</code>. Kuch tags self-closing hote hain, jaise <code>&lt;img&gt;</code>.</p>
+            <h3>Common Tags</h3>
+            <ul>
+                <!-- List of common tags with explanations -->
+                <li><code>&lt;h1&gt; to &lt;h6&gt;</code>: Headings ke liye, <code>&lt;h1&gt;</code> sabse bada, <code>&lt;h6&gt;</code> sabse chhota.</li>
+                <li><code>&lt;p&gt;</code>: Paragraphs ke liye text likhne ke liye.</li>
+                <li><code>&lt;a&gt;</code>: Hyperlinks banane ke liye, <code>href</code> attribute ke saath.</li>
+                <li><code>&lt;img&gt;</code>: Images dikhane ke liye, self-closing tag.</li>
+                <li><code>&lt;div&gt;</code>: Content ko group karne ke liye, CSS styling ke liye useful.</li>
+            </ul>
+            <!-- Example of tags -->
+            <h3>Example: Using Common Tags</h3>
+            <p>Ye ek <a href="https://example.com">link</a> hai aur ek heading:</p>
+            <h3>Subheading Example</h3>
+            <pre>
+&lt;h3&gt;Subheading Example&lt;/h3&gt; <!-- Heading level 3 -->
+&lt;p&gt;Ye ek &lt;a href="https://example.com"&gt;link&lt;/a&gt; hai.&lt;/p&gt; <!-- Paragraph with a link -->
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>&lt;h3&gt;</code>: Level 3 heading, chhota heading ke liye.<br>
+                - <code>&lt;a href="..."&gt;</code>: Link banata hai jo <code>href</code> ke URL pe jata hai.<br>
+                - <code>&lt;p&gt;</code>: Text ko paragraph mein organize karta hai.
+            </p>
+        </section>
+
+        <!-- Topic 3: HTML Attributes -->
+        <section id="attributes">
+            <h2>3. HTML Attributes</h2>
+            <p>Attributes tags ko extra information dete hain, jo unke behavior ya appearance ko modify karte hain. Attributes hamesha opening tag mein hote hain.</p>
+            <h3>Common Attributes</h3>
+            <ul>
+                <!-- List of common attributes with explanations -->
+                <li><code>id</code>: Element ko unique identifier deta hai, CSS/JS ke liye useful.</li>
+                <li><code>class</code>: Multiple elements ko group karta hai for styling.</li>
+                <li><code>style</code>: Inline CSS ke liye, direct styling karta hai.</li>
+                <li><code>href</code>: Links ka destination URL specify karta hai.</li>
+                <li><code>alt</code>: Images ke liye alternate text, accessibility ke liye zaroori.</li>
+            </ul>
+            <!-- Example of attributes -->
+            <h3>Example: Using Attributes</h3>
+            <p id="demo" style="color: green;">Ye paragraph green hai aur iska id "demo" hai.</p>
+            <pre>
+&lt;p id="demo" style="color: green;"&gt;Ye paragraph green hai aur iska id "demo" hai.&lt;/p&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>id="demo"</code>: Is paragraph ko unique ID deta hai.<br>
+                - <code>style="color: green;"</code>: Inline CSS se text ka color green karta hai.
+            </p>
+        </section>
+
+        <!-- Topic 4: Semantic HTML -->
+        <section id="semantic">
+            <h2>4. Semantic HTML</h2>
+            <p>Semantic HTML tags content ka meaning clear karte hain, jo accessibility aur SEO ke liye acha hai. Ye batate hain ki content ka purpose kya hai.</p>
+            <h3>Common Semantic Tags</h3>
+            <ul>
+                <!-- List of semantic tags with explanations -->
+                <li><code>&lt;header&gt;</code>: Page ya section ka introductory content, jaise title ya logo.</li>
+                <li><code>&lt;nav&gt;</code>: Navigation links ke liye.</li>
+                <li><code>&lt;main&gt;</code>: Page ka primary content.</li>
+                <li><code>&lt;article&gt;</code>: Independent content, jaise blog post.</li>
+                <li><code>&lt;section&gt;</code>: Thematic grouping of content.</li>
+                <li><code>&lt;footer&gt;</code>: Page ya section ka footer, jaise copyright info.</li>
+            </ul>
+            <!-- Example of semantic HTML -->
+            <h3>Example: Semantic Structure</h3>
+            <pre>
+&lt;header&gt; <!-- Page ka header -->
+    &lt;h1&gt;Welcome to My Site&lt;/h1&gt;
+&lt;/header&gt;
+&lt;nav&gt; <!-- Navigation links -->
+    &lt;a href="#home"&gt;Home&lt;/a&gt; | &lt;a href="#about"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+&lt;main&gt; <!-- Main content -->
+    &lt;article&gt;This is a blog post.&lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt; <!-- Footer with copyright -->
+    &lt;p&gt;Copyright 2025&lt;/p&gt;
+&lt;/footer&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>&lt;header&gt;</code>: Page ka top section, jaise title ya logo ke liye.<br>
+                - <code>&lt;nav&gt;</code>: Navigation menu ke liye links.<br>
+                - <code>&lt;main&gt;</code>: Page ka main content area.<br>
+                - <code>&lt;footer&gt;</code>: Page ke bottom mein info, jaise copyright.
+            </p>
+        </section>
+
+        <!-- Topic 5: HTML Forms -->
+        <section id="forms">
+            <h2>5. HTML Forms</h2>
+            <p>Forms user se input lene ke liye hote hain, jaise login, registration, ya search. Ye data server pe bhej sakte hain.</p>
+            <h3>Common Form Elements</h3>
+            <ul>
+                <!-- List of form elements with explanations -->
+                <li><code>&lt;form&gt;</code>: Form ka container, action aur method attributes ke saath.</li>
+                <li><code>&lt;input&gt;</code>: Input fields jaise text, password, radio, checkbox.</li>
+                <li><code>&lt;label&gt;</code>: Input fields ke liye labels, accessibility ke liye.</li>
+                <li><code>&lt;select&gt;</code> aur <code>&lt;option&gt;</code>: Dropdown menus ke liye.</li>
+                <li><code>&lt;textarea&gt;</code>: Multi-line text input ke liye.</li>
+                <li><code>&lt;button&gt;</code>: Submit ya reset button.</li>
+            </ul>
+            <!-- Example of a form -->
+            <h3>Example: Simple Form</h3>
+            <form action="/submit" method="POST">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Enter username" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter email">
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                </select>
+                <button type="submit">Submit</button>
+            </form>
+            <pre>
+&lt;form action="/submit" method="POST"&gt; <!-- Form server pe data bhejta hai -->
+    &lt;label for="username"&gt;Username:&lt;/label&gt; <!-- Label input ko describe karta hai -->
+    &lt;input type="text" id="username" name="username" placeholder="Enter username" required&gt; <!-- Text input, mandatory field -->
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" placeholder="Enter email"&gt; <!-- Email input -->
+    &lt;label for="country"&gt;Country:&lt;/label&gt;
+    &lt;select id="country" name="country"&gt; <!-- Dropdown menu -->
+        &lt;option value="india"&gt;India&lt;/option&gt;
+        &lt;option value="usa"&gt;USA&lt;/option&gt;
+    &lt;/select&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt; <!-- Submit button -->
+&lt;/form&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>action="/submit"</code>: Form data kahan bhejna hai.<br>
+                - <code>method="POST"</code>: Data secure tarike se bhejne ka method.<br>
+                - <code>required</code>: Input field mandatory karta hai.<br>
+                - <code>&lt;select&gt;</code>: Dropdown list banata hai.
+            </p>
+        </section>
+
+        <!-- Topic 6: Multimedia in HTML -->
+        <section id="multimedia">
+            <h2>6. Multimedia in HTML</h2>
+            <p>HTML images, audio, aur video content ko support karta hai. Ye webpage ko interactive banate hain.</p>
+            <h3>Multimedia Tags</h3>
+            <ul>
+                <!-- List of multimedia tags with explanations -->
+                <li><code>&lt;img&gt;</code>: Images dikhane ke liye, <code>src</code> aur <code>alt</code> attributes ke saath.</li>
+                <li><code>&lt;audio&gt;</code>: Audio files play karne ke liye.</li>
+                <li><code>&lt;video&gt;</code>: Video files play karne ke liye, controls ke saath.</li>
+            </ul>
+            <!-- Example of multimedia -->
+            <h3>Example: Image and Video</h3>
+            <p>Ek sample image:</p>
+            <img src="https://via.placeholder.com/150" alt="Sample placeholder image">
+            <pre>
+&lt;img src="https://via.placeholder.com/150" alt="Sample placeholder image"&gt; <!-- Image tag -->
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>src</code>: Image ka URL ya path.<br>
+                - <code>alt</code>: Image load na ho to alternate text dikhta hai, accessibility ke liye zaroori.
+            </p>
+        </section>
+
+        <!-- Topic 7: HTML Tables -->
+        <section id="tables">
+            <h2>7. HTML Tables</h2>
+            <p>Tables data ko tabular form mein dikhane ke liye use hote hain, jaise spreadsheets. Inka use data organize karne ke liye hota hai.</p>
+            <h3>Table Tags</h3>
+            <ul>
+                <!-- List of table tags with explanations -->
+                <li><code>&lt;table&gt;</code>: Table ka container.</li>
+                <li><code>&lt;tr&gt;</code>: Table row define karta hai.</li>
+                <li><code>&lt;th&gt;</code>: Table header cells, bold text ke liye.</li>
+                <li><code>&lt;td&gt;</code>: Table data cells.</li>
+            </ul>
+            <!-- Example of a table -->
+            <h3>Example: Simple Table</h3>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                </tr>
+                <tr>
+                    <td>Rahul</td>
+                    <td>25</td>
+                    <td>Delhi</td>
+                </tr>
+                <tr>
+                    <td>Priya</td>
+                    <td>30</td>
+                    <td>Mumbai</td>
+                </tr>
+            </table>
+            <pre>
+&lt;table&gt; <!-- Table ka container -->
+    &lt;tr&gt; <!-- Pehli row, headers ke liye -->
+        &lt;th&gt;Name&lt;/th&gt; <!-- Header cell -->
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;City&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt; <!-- Dusri row, data ke liye -->
+        &lt;td&gt;Rahul&lt;/td&gt; <!-- Data cell -->
+        &lt;td&gt;25&lt;/td&gt;
+        &lt;td&gt;Delhi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt; <!-- Teesri row -->
+        &lt;td&gt;Priya&lt;/td&gt;
+        &lt;td&gt;30&lt;/td&gt;
+        &lt;td&gt;Mumbai&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>&lt;tr&gt;</code>: Har row ko define karta hai.<br>
+                - <code>&lt;th&gt;</code>: Header cells bold aur centered hote hain.<br>
+                - <code>&lt;td&gt;</code>: Regular data cells.
+            </p>
+        </section>
+
+        <!-- Topic 8: HTML Lists -->
+        <section id="lists">
+            <h2>8. HTML Lists</h2>
+            <p>Lists content ko organized tarike se present karte hain. Do types ke lists hote hain: ordered aur unordered.</p>
+            <h3>List Tags</h3>
+            <ul>
+                <!-- List of list tags with explanations -->
+                <li><code>&lt;ul&gt;</code>: Unordered list, bullet points ke saath.</li>
+                <li><code>&lt;ol&gt;</code>: Ordered list, numbers ya letters ke saath.</li>
+                <li><code>&lt;li&gt;</code>: List item, har list ka ek element.</li>
+            </ul>
+            <!-- Example of lists -->
+            <h3>Example: Ordered and Unordered Lists</h3>
+            <p>Unordered List:</p>
+            <ul>
+                <li>Apple</li>
+                <li>Banana</li>
+            </ul>
+            <p>Ordered List:</p>
+            <ol>
+                <li>First Step</li>
+                <li>Second Step</li>
+            </ol>
+            <pre>
+&lt;ul&gt; <!-- Unordered list, bullet points -->
+    &lt;li&gt;Apple&lt;/li&gt; <!-- List item -->
+    &lt;li&gt;Banana&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt; <!-- Ordered list, numbered -->
+    &lt;li&gt;First Step&lt;/li&gt;
+    &lt;li&gt;Second Step&lt;/li&gt;
+&lt;/ol&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>&lt;ul&gt;</code>: Bullet points wali list banata hai.<br>
+                - <code>&lt;ol&gt;</code>: Numbered list banata hai.<br>
+                - <code>&lt;li&gt;</code>: Har item ko define karta hai.
+            </p>
+        </section>
+
+        <!-- Topic 9: HTML Best Practices -->
+        <section id="best-practices">
+            <h2>9. HTML Best Practices</h2>
+            <p>Good HTML code likhne ke liye kuch practices follow karne chahiye taaki code clean, accessible, aur maintainable ho.</p>
+            <h3>Best Practices</h3>
+            <ul>
+                <!-- List of best practices with explanations -->
+                <li>Properly close all tags, jaise <code>&lt;p&gt;&lt;/p&gt;</code>.</li>
+                <li>Semantic tags use karo, jaise <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>.</li>
+                <li><code>alt</code> attribute images mein daalo for accessibility.</li>
+                <li>Consistent indentation rakho taaki code readable ho.</li>
+                <li>External CSS aur JS files use karo bade projects ke liye.</li>
+                <li>Validate HTML code using tools jaise W3C Validator.</li>
+            </ul>
+            <!-- Example of best practice -->
+            <h3>Example: Accessible Image</h3>
+            <img src="https://via.placeholder.com/100" alt="Descriptive text for accessibility">
+            <pre>
+&lt;img src="https://via.placeholder.com/100" alt="Descriptive text for accessibility"&gt;
+            </pre>
+            <!-- Comments explaining example -->
+            <p>
+                - <code>alt</code>: Screen readers ke liye image ka description deta hai.<br>
+                - Semantic tags aur clean code accessibility aur SEO improve karte hain.
+            </p>
+        </section>
+    </div>
+
+    <!-- Footer section -->
+    <footer>
+        <p>&copy; 2025 HTML Tutorial by Saurav rawat. All rights reserved.</p>
+        <p>Learn more at <a href="https://www.w3schools.com/html/">W3Schools</a> or <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN Web Docs</a></p>
+    </footer>
+</body>
+</html>
